@@ -1,0 +1,15 @@
+# game data / derived game data: never commit
+*.bin
+*.BIN
+*.cue
+*.iso
+*.xdelta
+exe.raw
+extracted/
+gfx_orig/
+gfx/
+ghidra/
+build/
+media/
+__pycache__/
+.DS_Store

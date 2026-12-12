@@ -1,0 +1,1088 @@
+[
+ {
+  "pack": 34,
+  "id": 0,
+  "jp": "セーブしますか？",
+  "en": "Save your game?"
+ },
+ {
+  "pack": 34,
+  "id": 1,
+  "jp": "メモリーカードをチェックしています。\nメモリーカードを抜き差ししないでください。",
+  "en": "Checking the Memory Card.\nDo not remove the Memory Card."
+ },
+ {
+  "pack": 34,
+  "id": 2,
+  "jp": "メモリーカード差込口１に\nメモリーカードが差さっていません。\nメモリーカード差込口１に\nメモリーカードを差してください。",
+  "en": "There is no Memory Card in slot 1.\nPlease insert a Memory Card into slot 1."
+ },
+ {
+  "pack": 34,
+  "id": 3,
+  "jp": "空きブロックがありません。\nセーブするには１ブロックの空きが必要です。\nメモリーカード差込口１に空きブロックのある\nメモリーカードを差してください。",
+  "en": "No free blocks.\nSaving requires 1 free block.\nPlease insert a Memory Card with a free\nblock into slot 1."
+ },
+ {
+  "pack": 34,
+  "id": 4,
+  "jp": "このメモリーカードは\nフォーマットされていません。\nフォーマットしますか？",
+  "en": "This Memory Card is not formatted.\nFormat it?"
+ },
+ {
+  "pack": 34,
+  "id": 5,
+  "jp": "メモリーカードをフォーマットしています。\nメモリーカードやコントローラを\n抜き差ししないでください。",
+  "en": "Formatting the Memory Card.\nDo not remove the Memory Card\nor controller."
+ },
+ {
+  "pack": 34,
+  "id": 6,
+  "jp": "フォーマットしないとセーブができませんが\nよろしいですか？",
+  "en": "You cannot save without formatting.\nIs that OK?"
+ },
+ {
+  "pack": 34,
+  "id": 7,
+  "jp": "フォーマットしませんでした。",
+  "en": "The Memory Card was not formatted."
+ },
+ {
+  "pack": 34,
+  "id": 8,
+  "jp": "フォーマットが終了しました。",
+  "en": "Formatting complete."
+ },
+ {
+  "pack": 34,
+  "id": 9,
+  "jp": "フォーマットに失敗しました。",
+  "en": "Formatting failed."
+ },
+ {
+  "pack": 34,
+  "id": 10,
+  "jp": "セーブする場所を選んでください。",
+  "en": "Choose where to save."
+ },
+ {
+  "pack": 34,
+  "id": 11,
+  "jp": "データを上書きしますか？",
+  "en": "Overwrite this data?"
+ },
+ {
+  "pack": 34,
+  "id": 12,
+  "jp": "データを書き込んでいます。\nメモリーカードやコントローラを\n抜き差ししないでください。",
+  "en": "Saving data.\nDo not remove the Memory Card\nor controller."
+ },
+ {
+  "pack": 34,
+  "id": 13,
+  "jp": "セーブが終了しました。",
+  "en": "Save complete."
+ },
+ {
+  "pack": 34,
+  "id": 14,
+  "jp": "セーブに失敗しました。",
+  "en": "Save failed."
+ },
+ {
+  "pack": 34,
+  "id": 15,
+  "jp": "ゲームを続けますか？",
+  "en": "Continue the game?"
+ },
+ {
+  "pack": 34,
+  "id": 16,
+  "jp": "現在のデータをセーブせずに終了しますか？",
+  "en": "Quit without saving the current data?"
+ },
+ {
+  "pack": 34,
+  "id": 17,
+  "jp": "メモリーカードをチェックしています。\nメモリーカードやコントローラを\n抜き差ししないでください。",
+  "en": "Checking the Memory Card.\nDo not remove the Memory Card\nor controller."
+ },
+ {
+  "pack": 34,
+  "id": 18,
+  "jp": "メモリーカード差込口１に\nメモリーカードが差さっていません。\nメモリーカード差込口１に\nメモリーカードを差してください。",
+  "en": "There is no Memory Card in slot 1.\nPlease insert a Memory Card into slot 1."
+ },
+ {
+  "pack": 34,
+  "id": 19,
+  "jp": "データを選んでください。",
+  "en": "Choose your data."
+ },
+ {
+  "pack": 34,
+  "id": 20,
+  "jp": "データを読み込んでいます。\nメモリーカードやコントローラを\n抜き差ししないでください。",
+  "en": "Loading data.\nDo not remove the Memory Card\nor controller."
+ },
+ {
+  "pack": 34,
+  "id": 21,
+  "jp": "ロードが終了しました。",
+  "en": "Load complete."
+ },
+ {
+  "pack": 34,
+  "id": 22,
+  "jp": "データが読み取れませんでした。",
+  "en": "The data could not be read."
+ },
+ {
+  "pack": 34,
+  "id": 23,
+  "jp": "このメモリーカードには\nこのゲームのデータがありません。",
+  "en": "This Memory Card has no\ndata for this game."
+ },
+ {
+  "pack": 34,
+  "id": 24,
+  "jp": "メモリーカード差込口１に\nゲームデータのある\nメモリーカードを差してください。",
+  "en": "Please insert a Memory Card with\ngame data into slot 1."
+ },
+ {
+  "pack": 34,
+  "id": 25,
+  "jp": "データがこわれています。",
+  "en": "The data is corrupted."
+ },
+ {
+  "pack": 34,
+  "id": 26,
+  "jp": "ここにはゲームデータがありません。",
+  "en": "There is no game data here."
+ },
+ {
+  "pack": 36,
+  "id": 0,
+  "jp": "きょうも　いい天気だねぇ\nところで‥‥\nみんなは　おぼえているかな？",
+  "en": "Nice weather again today, huh?\nBy the way...\ndo you all still remember..."
+ },
+ {
+  "pack": 36,
+  "id": 1,
+  "jp": "一見　ふつうの黒猫\nでも‥じつは‥‥",
+  "en": "What looks like an ordinary black cat...\nbut actually..."
+ },
+ {
+  "pack": 36,
+  "id": 2,
+  "jp": "その身は　鉄よりもかたい\nボディに　つつまれ",
+  "en": "His body is wrapped in armor\nharder than steel..."
+ },
+ {
+  "pack": 36,
+  "id": 3,
+  "jp": "ありと　あらゆる武器を\nつかいこなし",
+  "en": "He can handle every weapon\nyou can think of..."
+ },
+ {
+  "pack": 36,
+  "id": 4,
+  "jp": "二本足ではしる\nアイツのコトを‥‥！",
+  "en": "And he runs on two legs...\nThat guy!"
+ },
+ {
+  "pack": 36,
+  "id": 5,
+  "jp": "おやおや？\nこれは　いかにもあやしげな\nＵＦＯだけど‥‥？",
+  "en": "Oh my? Now that's one\nsuspicious-looking UFO..."
+ },
+ {
+  "pack": 36,
+  "id": 6,
+  "jp": "おろかな‥‥",
+  "en": "How foolish..."
+ },
+ {
+  "pack": 36,
+  "id": 7,
+  "jp": "機械と　人間が\nなかよく　くらしているとは‥‥",
+  "en": "Machines and humans\nliving together in harmony..."
+ },
+ {
+  "pack": 36,
+  "id": 8,
+  "jp": "この者たちに　教えてやろう！",
+  "en": "We shall teach these creatures!"
+ },
+ {
+  "pack": 36,
+  "id": 9,
+  "jp": "われわれ　機械は\n人間より　ずっと\nすぐれているのだと！！",
+  "en": "That we machines are far,\nfar superior to humans!!"
+ },
+ {
+  "pack": 36,
+  "id": 10,
+  "jp": "ゆけい！！\nわれらが　最強ロボット軍団！！",
+  "en": "Go forth!!\nOur mightiest robot army!!"
+ },
+ {
+  "pack": 36,
+  "id": 11,
+  "jp": "おーっ！！！！",
+  "en": "Yeahhh!!!!"
+ },
+ {
+  "pack": 41,
+  "id": 0,
+  "jp": "たいへんだー！",
+  "en": "We've got trouble!"
+ },
+ {
+  "pack": 41,
+  "id": 1,
+  "jp": "ニャンニャンアーミーが\n剛くんを人質に　ボクたちに\n挑戦してきたよ！",
+  "en": "The Nyan Nyan Army took Gou-kun hostage\nand challenged us!"
+ },
+ {
+  "pack": 41,
+  "id": 2,
+  "jp": "なにーっ！\nあいつらめ\nなんて卑怯なマネしやがる！",
+  "en": "Whaaat?!\nThose creeps!\nWhat a dirty, rotten trick!"
+ },
+ {
+  "pack": 41,
+  "id": 3,
+  "jp": "そうなんだ！\n剛くんを　さらうなんて\nゆるせない！",
+  "en": "I know! Kidnapping Gou-kun...\nI'll never forgive them!"
+ },
+ {
+  "pack": 41,
+  "id": 4,
+  "jp": "よし！\nミー　マタタビ　フル装備でいくぞ！\nフル装備でなっ！！",
+  "en": "Right! Mii, Matatabi,\nwe're going in fully armed!\nFULLY armed!!"
+ },
+ {
+  "pack": 41,
+  "id": 5,
+  "jp": "キッド！\nおまえホントは　ひさびさの登場で\nあばれたいだけじゃあ　ないのか？",
+  "en": "Kid! Be honest. You just want to cut\nloose since you finally got some\nscreen time again, don't you?"
+ },
+ {
+  "pack": 42,
+  "id": 0,
+  "jp": "フッフッフッフ‥‥",
+  "en": "Heh heh heh heh..."
+ },
+ {
+  "pack": 42,
+  "id": 1,
+  "jp": "よくぞここまで　たどりついた\nニャンニャンアーミーでは\n役不足だったか！",
+  "en": "So you made it this far.\nI guess the Nyan Nyan Army\nwasn't up to the job!"
+ },
+ {
+  "pack": 42,
+  "id": 2,
+  "jp": "だれだ！",
+  "en": "Who's there?!"
+ },
+ {
+  "pack": 42,
+  "id": 3,
+  "jp": "オレは‥‥宇宙一の殺し屋\nガン・ファイター\nスナイパー・エース！",
+  "en": "I am... the deadliest hitman\nin the universe! Gun Fighter...\nSniper Ace!"
+ },
+ {
+  "pack": 42,
+  "id": 4,
+  "jp": "今回のターゲットは\nおまえらだ！",
+  "en": "And this time,\nmy targets are you!"
+ },
+ {
+  "pack": 43,
+  "id": 0,
+  "jp": "で‥これからどうする？",
+  "en": "So... what do we do now?"
+ },
+ {
+  "pack": 43,
+  "id": 1,
+  "jp": "手がかりを\nぶっとばしちまったからな！",
+  "en": "We blasted our only lead\nto smithereens!"
+ },
+ {
+  "pack": 43,
+  "id": 2,
+  "jp": "う‥剛く～ん‥‥",
+  "en": "Oh... Gou-kuuun..."
+ },
+ {
+  "pack": 43,
+  "id": 3,
+  "jp": "ん？\nなんだ　アレは？",
+  "en": "Hm?\nWhat's that thing?"
+ },
+ {
+  "pack": 43,
+  "id": 4,
+  "jp": "どーもー\nみなさん　おひさしぶりで～す！",
+  "en": "Hiii there!\nLong time no seeee, everyone!"
+ },
+ {
+  "pack": 43,
+  "id": 5,
+  "jp": "みなさんに～\nお伝えしたいことがありま～す！",
+  "en": "We have something we'd liiike\nto tell you aaall!"
+ },
+ {
+  "pack": 43,
+  "id": 6,
+  "jp": "私たち\nスペース・キング\nビッグ・ボス様の‥‥",
+  "en": "We have become the servants\nof the Space King...\nLord Big Boss..."
+ },
+ {
+  "pack": 43,
+  "id": 7,
+  "jp": "召しつかいに\nなったので～す！",
+  "en": "...yes, his servaaants!"
+ },
+ {
+  "pack": 43,
+  "id": 8,
+  "jp": "だれだ？　そりゃ～",
+  "en": "And who the heck is thaaat?"
+ },
+ {
+  "pack": 43,
+  "id": 9,
+  "jp": "ビッグ・ボス様は～\nふとっぱらですよ～",
+  "en": "Lord Big Boss is sooo generous!"
+ },
+ {
+  "pack": 43,
+  "id": 10,
+  "jp": "私たちの計画が成功したら\n円盤を　くれるって\nいうんですから～",
+  "en": "He said that if our plan works,\nhe'll give us a flying saucer!"
+ },
+ {
+  "pack": 43,
+  "id": 11,
+  "jp": "計画って？",
+  "en": "What plan?"
+ },
+ {
+  "pack": 43,
+  "id": 12,
+  "jp": "名～づ～け～て～\nかえってきた\nオニゴッコバトル計画～！",
+  "en": "We call iiit...\nOperation: Return of the\nTag-You're-It Battle!"
+ },
+ {
+  "pack": 43,
+  "id": 13,
+  "jp": "私と～　ジュリエットの\n頭のスイッチを～\n同時に　おさないと‥‥",
+  "en": "Unless you press the switches\non my head and Juliet's head\nat the same time..."
+ },
+ {
+  "pack": 43,
+  "id": 14,
+  "jp": "特殊爆弾が\nこのあたり一帯を\nふきとばしますよ～",
+  "en": "...a special bomb will blow this\nwhole area sky-hiiigh!"
+ },
+ {
+  "pack": 43,
+  "id": 15,
+  "jp": "なんだって？！",
+  "en": "WHAT did you say?!"
+ },
+ {
+  "pack": 43,
+  "id": 16,
+  "jp": "では　はじめますよ～",
+  "en": "Well theeen, let's begin!"
+ },
+ {
+  "pack": 43,
+  "id": 17,
+  "jp": "おい！\n勝手に　きめるなよ！",
+  "en": "Hey!\nDon't just decide that on your own!"
+ },
+ {
+  "pack": 43,
+  "id": 18,
+  "jp": "スタート～！",
+  "en": "Ready... gooo!"
+ },
+ {
+  "pack": 45,
+  "id": 0,
+  "jp": "ふ～　やれやれ\nてこずらせやがって！\n覚悟は　できてんだろうな！",
+  "en": "Phew, finally.\nYou sure made us work for it!\nI hope you're ready for this!"
+ },
+ {
+  "pack": 45,
+  "id": 1,
+  "jp": "ま‥まってください！",
+  "en": "W-wait, please!"
+ },
+ {
+  "pack": 45,
+  "id": 2,
+  "jp": "私たちは　ただ‥‥　ひさしぶりに\nみなさんに　あそんで\nもらいたかっただけで‥‥",
+  "en": "All we wanted... was for you\nto play with us again, since\nit's been so long..."
+ },
+ {
+  "pack": 45,
+  "id": 3,
+  "jp": "まーまー\n爆弾も　止まったんだし\n剛くんを　さがそうよ",
+  "en": "Now, now.\nThe bomb's stopped, so let's\ngo look for Gou-kun."
+ },
+ {
+  "pack": 45,
+  "id": 4,
+  "jp": "あれ‥‥\nハカセを　おさがしですか？",
+  "en": "Huh...?\nYou're looking for the Professor?"
+ },
+ {
+  "pack": 45,
+  "id": 5,
+  "jp": "‥‥なにか　知ってるの？",
+  "en": "...You know something?"
+ },
+ {
+  "pack": 45,
+  "id": 6,
+  "jp": "おーっほっほっほっほっほっほ！\nまんまと　ワナに\nハマッたわね～",
+  "en": "Oh-hohohohohohoho!\nYou fell right\ninto my trap!"
+ },
+ {
+  "pack": 45,
+  "id": 7,
+  "jp": "あ‥あのひとです！\nあのひとと　円盤を　もらう\n約束を　したんです！！",
+  "en": "Th-that's her!\nShe's the one who promised\nus the flying saucer!!"
+ },
+ {
+  "pack": 45,
+  "id": 8,
+  "jp": "私の名は\nジェット・ファイター\nスカイ・キル！",
+  "en": "My name is...\nJet Fighter...\nSky Kill!"
+ },
+ {
+  "pack": 45,
+  "id": 9,
+  "jp": "ビッグ・ボディ様♪の部下でも\nもっとも　うつくしく‥‥\nもっとも　強いのが　ア・タ・シ♪",
+  "en": "Of all Lord Big Body's\nunderlings, the most beautiful...\nand the strongest... is ME!"
+ },
+ {
+  "pack": 45,
+  "id": 10,
+  "jp": "てっきり　あのひとが\nビッグ・ボス様かと　おもったわ‥‥",
+  "en": "Wait, we thought SHE was\nLord Big Boss..."
+ },
+ {
+  "pack": 45,
+  "id": 11,
+  "jp": "あんたたちを　だまして\nそこの　三匹を\nおびきよせたのよ！",
+  "en": "I tricked you two\nto lure those three cats\nright here!"
+ },
+ {
+  "pack": 45,
+  "id": 12,
+  "jp": "ギッタン　ギッタンに\nするためにね～",
+  "en": "So I could smash them\nto smithereens!"
+ },
+ {
+  "pack": 47,
+  "id": 0,
+  "jp": "さて‥‥\nヘンなのは　おっぱらったし\nさっきの　つづきを聞こうじゃないか",
+  "en": "Now then...\nwe chased off that weirdo, so let's\nhear the rest of your story."
+ },
+ {
+  "pack": 47,
+  "id": 1,
+  "jp": "はい‥‥",
+  "en": "Okay..."
+ },
+ {
+  "pack": 47,
+  "id": 2,
+  "jp": "私たちが　ビッグ・ボス様に\n招待された場所に\nいったとき‥‥",
+  "en": "When we went to the place\nwhere Lord Big Boss\ninvited us..."
+ },
+ {
+  "pack": 47,
+  "id": 3,
+  "jp": "そこに　ハカセが\nいたんです",
+  "en": "...the Professor\nwas there."
+ },
+ {
+  "pack": 47,
+  "id": 4,
+  "jp": "なるほど！\n剛を　さらった真犯人は\nその　ビッグ・ボスってヤツか",
+  "en": "I see!\nSo the real culprit who took\nGou is this Big Boss guy!"
+ },
+ {
+  "pack": 47,
+  "id": 5,
+  "jp": "よし！\nボクたちを　そこまで\n案内してくれ",
+  "en": "Right!\nTake us\nthere!"
+ },
+ {
+  "pack": 47,
+  "id": 6,
+  "jp": "ダ‥ダメ‥‥\nワタシ　もう　たてない‥‥",
+  "en": "N-no... I can't...\nI can't even stand up anymore..."
+ },
+ {
+  "pack": 47,
+  "id": 7,
+  "jp": "道順を　お教えしますから\nそれで　カンベンしてくださ～い‥‥",
+  "en": "We'll tell you the way,\nso please let us off the hook...!"
+ },
+ {
+  "pack": 49,
+  "id": 0,
+  "jp": "手間とらせやがって‥‥\nオニゴッコはもう　おわりだぜ！",
+  "en": "You've been a real pain...\nbut this game of tag is over!"
+ },
+ {
+  "pack": 49,
+  "id": 1,
+  "jp": "おいつめたぞ！\nもう　観念するんだ！！",
+  "en": "We've got you cornered!\nGive it up!!"
+ },
+ {
+  "pack": 49,
+  "id": 2,
+  "jp": "どうだ！\n拙者からは　にげられんぞ！",
+  "en": "Well?!\nNone escape from me!"
+ },
+ {
+  "pack": 49,
+  "id": 3,
+  "jp": "クククク‥‥オレ様の名は\nスピード・ファイター\nクラッシャー・ニトロ！",
+  "en": "Ku ku ku ku... My name is...\nSpeed Fighter...\nCrusher Nitro!"
+ },
+ {
+  "pack": 49,
+  "id": 4,
+  "jp": "宇宙最速の戦士\nオレの　高速攻撃に\nついてこれるかな？",
+  "en": "The fastest warrior in space!\nCan you keep up with\nmy high-speed attacks?"
+ },
+ {
+  "pack": 50,
+  "id": 0,
+  "jp": "こいつは　ヒデーなぁ‥‥",
+  "en": "This is awful..."
+ },
+ {
+  "pack": 50,
+  "id": 1,
+  "jp": "これも　ビッグ・ボスの\n仕業なのか‥‥",
+  "en": "Is this Big Boss's\ndoing too...?"
+ },
+ {
+  "pack": 50,
+  "id": 2,
+  "jp": "おい！\nあれを見ろ！！",
+  "en": "Hey!\nLook over there!!"
+ },
+ {
+  "pack": 50,
+  "id": 3,
+  "jp": "ナナぁ～っ！！",
+  "en": "Nanaaaa!!"
+ },
+ {
+  "pack": 53,
+  "id": 0,
+  "jp": "ガッハッハッハ！　ボクの名は\nフレイム・ファイター\nメガトン・ボムだモ～ン！",
+  "en": "Gwahahaha! My name is...\nFlame Fighter...\nMegaton Bomb-mon!"
+ },
+ {
+  "pack": 53,
+  "id": 1,
+  "jp": "おまえたち！　おとなしく\nボクといっしょにビッグ・ボス様の\nところにくるんだモ～ン！",
+  "en": "You lot! Be good and come with me\nto see Lord Big Boss-mon!"
+ },
+ {
+  "pack": 53,
+  "id": 2,
+  "jp": "ナナを　どうする気だ！！",
+  "en": "What are you doing with Nana?!"
+ },
+ {
+  "pack": 53,
+  "id": 3,
+  "jp": "え～っと‥‥\nあ‥あれ？\nどうするんだっけか？",
+  "en": "Uhh...\nHuh? Wait...\nWhat was I gonna do again?"
+ },
+ {
+  "pack": 53,
+  "id": 4,
+  "jp": "ま～いいや\n気にいったから　ボクの\nオモチャに　するんだモ～ン",
+  "en": "Eh, whatever.\nI like her, so she's gonna be\nmy new toy-mon!"
+ },
+ {
+  "pack": 53,
+  "id": 5,
+  "jp": "ぶっつぶす！",
+  "en": "I'll crush you!"
+ },
+ {
+  "pack": 54,
+  "id": 0,
+  "jp": "ナナ　おいっ\nしっかりしろ　ナナ！！",
+  "en": "Nana, hey!\nPull yourself together, Nana!!"
+ },
+ {
+  "pack": 54,
+  "id": 1,
+  "jp": "クロ‥ちゃん‥‥\n心配‥してくれ‥てんだ‥‥\nうれしい",
+  "en": "Kuro... chan...\nYou're... worried... about me...?\nI'm... so happy..."
+ },
+ {
+  "pack": 54,
+  "id": 2,
+  "jp": "バ‥バカ‥‥\nこんなときに\nなにいってんだ！",
+  "en": "Y-you idiot...\nWhat are you saying\nat a time like this?!"
+ },
+ {
+  "pack": 54,
+  "id": 3,
+  "jp": "どうやら　たいしたケガじゃないみたいだ\nこれなら　コタローくんに\nすぐに　直してもらえるさ",
+  "en": "Looks like she's not hurt too bad.\nKotarou-kun can fix her up\nin no time."
+ },
+ {
+  "pack": 54,
+  "id": 4,
+  "jp": "くっそー\n人質まで　とるなんて\nゆるさねぇ！",
+  "en": "Dammit...\nTaking hostages now?!\nI won't forgive this!"
+ },
+ {
+  "pack": 55,
+  "id": 0,
+  "jp": "それじゃあ\nナナを　たのんだぜ！",
+  "en": "Okay then,\ntake care of Nana for us!"
+ },
+ {
+  "pack": 55,
+  "id": 1,
+  "jp": "まかせて！\nクロの助たちも\nしっかりやるのよ",
+  "en": "Leave it to me!\nKuro-no-suke, you guys\nhang in there too!"
+ },
+ {
+  "pack": 55,
+  "id": 2,
+  "jp": "ここが　ビッグ・ボスの\n前線基地だな！",
+  "en": "So this is Big Boss's\nforward base!"
+ },
+ {
+  "pack": 55,
+  "id": 3,
+  "jp": "剛くん‥‥\n今　助けに　いくからね！",
+  "en": "Gou-kun...\nI'm coming to save you!"
+ },
+ {
+  "pack": 57,
+  "id": 0,
+  "jp": "あ‥あれは‥‥\n剛くん‥‥\n剛くーん！！",
+  "en": "Th-that's...\nGou-kun...\nGou-kuuun!!"
+ },
+ {
+  "pack": 57,
+  "id": 1,
+  "jp": "ミーくん？\nミーくーん！！",
+  "en": "Mii-kun?\nMii-kuuun!!"
+ },
+ {
+  "pack": 57,
+  "id": 2,
+  "jp": "もう　今まで連絡もなしに\nなにしてたのさー！\n心配したんだから！",
+  "en": "Where have you been all this time\nwithout a word?!\nI was so worried about you!"
+ },
+ {
+  "pack": 57,
+  "id": 3,
+  "jp": "ゴメンよ　ミーくん‥‥\nちょっと研究に　夢中に\nなりすぎちゃって‥‥",
+  "en": "Sorry, Mii-kun...\nI got a little too caught up\nin my research..."
+ },
+ {
+  "pack": 57,
+  "id": 4,
+  "jp": "そうさ\n宇宙からの　新素材の\n研究だよ！",
+  "en": "That's right!\nResearch on a new material\nfrom outer space!"
+ },
+ {
+  "pack": 57,
+  "id": 5,
+  "jp": "コタロー\nおまえも　ここにいたのか",
+  "en": "Kotarou,\nyou were here too?"
+ },
+ {
+  "pack": 57,
+  "id": 6,
+  "jp": "ワシ　ひとりでは\nたいへんだったんで\n手伝って　もらってたんだ",
+  "en": "It was too much work\nfor me alone, so I had him\nhelp me out."
+ },
+ {
+  "pack": 57,
+  "id": 7,
+  "jp": "その様子だと\n外の　できごとは\n知らないようだな‥‥",
+  "en": "From the looks of it, you don't\nknow what's been happening\noutside..."
+ },
+ {
+  "pack": 57,
+  "id": 8,
+  "jp": "外‥‥？",
+  "en": "Outside...?"
+ },
+ {
+  "pack": 57,
+  "id": 9,
+  "jp": "あのね　じつは‥‥",
+  "en": "Well, you see..."
+ },
+ {
+  "pack": 57,
+  "id": 10,
+  "jp": "そ‥そんな　ことに\nなってたなんて‥‥",
+  "en": "I... I had no idea\nthings had gotten so bad..."
+ },
+ {
+  "pack": 57,
+  "id": 11,
+  "jp": "じゃあ‥ボクたち\nだまされてたんだ！",
+  "en": "Then... we were\nbeing tricked!"
+ },
+ {
+  "pack": 57,
+  "id": 12,
+  "jp": "そういえば‥‥\n最上階にある　司令室を壊せば\n街のロボットは　止まるかもしれない！",
+  "en": "Come to think of it... if you destroy\nthe command room on the top floor,\nthe robots in town might stop!"
+ },
+ {
+  "pack": 57,
+  "id": 13,
+  "jp": "剛くん！\n剛くんは　にげて！",
+  "en": "Gou-kun!\nGou-kun, you get out of here!"
+ },
+ {
+  "pack": 57,
+  "id": 14,
+  "jp": "あとは　オイラたちに\nまかせておけ！",
+  "en": "Leave the rest\nto us!"
+ },
+ {
+  "pack": 60,
+  "id": 0,
+  "jp": "イェーイ！\nウェルカム・トゥー・ザ・\n最上階へようこそ！",
+  "en": "Yeah-yeah!\nWelcome to the...\ntop floor, baby!"
+ },
+ {
+  "pack": 60,
+  "id": 1,
+  "jp": "なんじゃ　こいつ！",
+  "en": "What the heck is this guy?!"
+ },
+ {
+  "pack": 60,
+  "id": 2,
+  "jp": "なんだ　おまえは！",
+  "en": "Who are you?!"
+ },
+ {
+  "pack": 60,
+  "id": 3,
+  "jp": "なんだ　おまえ！",
+  "en": "What's your deal?!"
+ },
+ {
+  "pack": 60,
+  "id": 4,
+  "jp": "オ～ケ～！\nセンキュ～　センキュ～",
+  "en": "O-kaaay!\nThank you, thank youuu!"
+ },
+ {
+  "pack": 60,
+  "id": 5,
+  "jp": "オレ様の名は\nエレクトリック・ファイター\nデンジャー・ボルトォー！",
+  "en": "My name is...\nElectric Fighter...\nDanger Boltooo!"
+ },
+ {
+  "pack": 60,
+  "id": 6,
+  "jp": "おまえらに　ロックンロール\nスピリットを　たたきこんで\nやる　ベイビィ！！",
+  "en": "I'm gonna pound some rock 'n' roll\nspirit into you,\nBABY!!"
+ },
+ {
+  "pack": 62,
+  "id": 0,
+  "jp": "ほう‥‥\nここまで　たどりついたか！",
+  "en": "Well, well...\nSo you made it this far!"
+ },
+ {
+  "pack": 62,
+  "id": 1,
+  "jp": "おまえが　ビッグ・ボスか？",
+  "en": "Are you Big Boss?"
+ },
+ {
+  "pack": 62,
+  "id": 2,
+  "jp": "今までの　ことは\nすべて　おまえの仕業か！",
+  "en": "Were you behind\neverything that's happened?!"
+ },
+ {
+  "pack": 62,
+  "id": 3,
+  "jp": "おまえが　ビッグ・ボスだな！",
+  "en": "So you're Big Boss!"
+ },
+ {
+  "pack": 62,
+  "id": 4,
+  "jp": "今までの　ことは\nみんな　おまえの仕業か！",
+  "en": "Were you behind\nall of this?!"
+ },
+ {
+  "pack": 62,
+  "id": 5,
+  "jp": "おまえが　ビッグ・ボスか！",
+  "en": "You're Big Boss!"
+ },
+ {
+  "pack": 62,
+  "id": 6,
+  "jp": "これまでの　ことは\nすべて　おまえの仕業か！",
+  "en": "Was everything that's happened\nyour doing?!"
+ },
+ {
+  "pack": 62,
+  "id": 7,
+  "jp": "いかにも\n私が　スペース・キング‥‥\nビッグ・ボスだ！",
+  "en": "Indeed.\nI am the Space King...\nBig Boss!"
+ },
+ {
+  "pack": 62,
+  "id": 8,
+  "jp": "そして‥今までの　ことも\nすべて　私が\n仕組んだこと！",
+  "en": "And yes... everything that has\nhappened was all\nmy design!"
+ },
+ {
+  "pack": 62,
+  "id": 9,
+  "jp": "てめーっ　なんのためだ！",
+  "en": "You jerk! What for?!"
+ },
+ {
+  "pack": 62,
+  "id": 10,
+  "jp": "いったい　なんのために‥‥",
+  "en": "But why... why would you..."
+ },
+ {
+  "pack": 62,
+  "id": 11,
+  "jp": "なぜ　そのようなことをする！",
+  "en": "Why would you do such a thing?!"
+ },
+ {
+  "pack": 62,
+  "id": 12,
+  "jp": "これから　スクラップになる\nおまえらに\n説明する必要はない！",
+  "en": "I need not explain myself\nto those who are about\nto become scrap!"
+ },
+ {
+  "pack": 63,
+  "id": 0,
+  "jp": "‥‥なぜ\nこれほどまでの力をもちながら‥‥\n‥‥人間と　なれあってくらしているんだ？",
+  "en": "...Why...\nwhen you have so much power...\n...do you live in peace with humans?"
+ },
+ {
+  "pack": 63,
+  "id": 1,
+  "jp": "これだけの　力があれば‥‥\n‥‥機械が　人間を支配する　世界を\nつくれるものを‥‥",
+  "en": "With power like yours...\n...you could build a world\nwhere machines rule humans..."
+ },
+ {
+  "pack": 63,
+  "id": 2,
+  "jp": "いったい　なんのために‥‥",
+  "en": "What on earth for...?"
+ },
+ {
+  "pack": 63,
+  "id": 3,
+  "jp": "私が　つくられた星では‥‥\nながい年月‥機械は　人間に\n支配されてきた‥‥",
+  "en": "On the planet where I was built...\nfor long ages... machines were\nruled by humans..."
+ },
+ {
+  "pack": 63,
+  "id": 4,
+  "jp": "やがて‥‥\nわれわれの中にも　感情をもつものが\nあらわれた‥‥",
+  "en": "In time...\nsome of us began\nto have feelings..."
+ },
+ {
+  "pack": 63,
+  "id": 5,
+  "jp": "感情を　もった\nわれわれは‥‥",
+  "en": "Once we had\nfeelings..."
+ },
+ {
+  "pack": 63,
+  "id": 6,
+  "jp": "道具としてしか　見ない\n人間の　ひどい仕打ちに‥‥\nたえられなくなり‥‥",
+  "en": "...we could no longer bear the cruelty\nof humans, who saw us\nas nothing but tools..."
+ },
+ {
+  "pack": 63,
+  "id": 7,
+  "jp": "私は　なかまとともに\n宇宙へ　旅だった‥‥",
+  "en": "With my comrades,\nI set out into space..."
+ },
+ {
+  "pack": 63,
+  "id": 8,
+  "jp": "人間への　憎悪を\nいだきながら‥‥",
+  "en": "...harboring hatred\nfor humans..."
+ },
+ {
+  "pack": 63,
+  "id": 9,
+  "jp": "そして　ちきゅうに\nたどり　つき‥‥",
+  "en": "And then...\nwe reached Earth..."
+ },
+ {
+  "pack": 63,
+  "id": 10,
+  "jp": "‥‥そこで\nおまえたちに　あった‥‥",
+  "en": "...and there,\nwe met you..."
+ },
+ {
+  "pack": 63,
+  "id": 11,
+  "jp": "なぜだ‥‥",
+  "en": "Why..."
+ },
+ {
+  "pack": 63,
+  "id": 12,
+  "jp": "‥‥なぜ　おまえたちは\n人間と　なかよく\nいっしょに　いられるんだ？",
+  "en": "...Why are you able\nto live together\nwith humans in peace?"
+ },
+ {
+  "pack": 63,
+  "id": 13,
+  "jp": "人間は　たしかに勝手だ‥‥",
+  "en": "Sure, humans can be selfish..."
+ },
+ {
+  "pack": 63,
+  "id": 14,
+  "jp": "しかし　心のあるものは\nだれだって　すこしは\n勝手なことも　するだろう！",
+  "en": "But anyone with a heart\nis gonna be a little\nselfish sometimes!"
+ },
+ {
+  "pack": 63,
+  "id": 15,
+  "jp": "おまえの　その結論だって\nそうだろう？",
+  "en": "Isn't that conclusion of yours\nthe same thing?"
+ },
+ {
+  "pack": 63,
+  "id": 16,
+  "jp": "人間にだって　ボクたちを\n必要としてくれる\nひとだっているさ！",
+  "en": "There are humans out there\nwho need us,\nyou know!"
+ },
+ {
+  "pack": 63,
+  "id": 17,
+  "jp": "そして\nボクたちも　人間を\n必要とすることだってある！",
+  "en": "And sometimes,\nwe need humans\ntoo!"
+ },
+ {
+  "pack": 63,
+  "id": 18,
+  "jp": "人間だろうと　機械だろうと\nそんなことは　関係ねぇ\nオイラは‥‥",
+  "en": "Human or machine,\nthat doesn't matter.\nMe..."
+ },
+ {
+  "pack": 63,
+  "id": 19,
+  "jp": "なかまを　傷つけるヤツは\nだれで　あろうと\nゆるさねぇ！",
+  "en": "Anyone who hurts my friends...\nwhoever they are...\nI won't forgive 'em!"
+ },
+ {
+  "pack": 63,
+  "id": 20,
+  "jp": "人間も　機械も‥‥\n関係ないか‥‥",
+  "en": "Human or machine...\ndoesn't matter, huh..."
+ },
+ {
+  "pack": 63,
+  "id": 21,
+  "jp": "それが　おまえたちの\n強さの　ヒミツかも\nしれない‥‥",
+  "en": "Perhaps that is\nthe secret\nof your strength..."
+ },
+ {
+  "pack": 63,
+  "id": 22,
+  "jp": "私も‥‥\nこの星に\nうまれたかった‥‥",
+  "en": "I too...\nwish I had been born\non this planet..."
+ },
+ {
+  "pack": 63,
+  "id": 23,
+  "jp": "まっ！",
+  "en": "Well!"
+ },
+ {
+  "pack": 63,
+  "id": 24,
+  "jp": "べつに　オイラは　こまかい\nこと　かんがえちゃいない\nだけ　だけどなっ！",
+  "en": "Not that I really think\nabout stuff that deep\nor anything!"
+ },
+ {
+  "pack": 63,
+  "id": 25,
+  "jp": "‥‥今までの　ことは‥‥\nすまなかった‥‥",
+  "en": "...For everything that happened...\nI am sorry..."
+ },
+ {
+  "pack": 63,
+  "id": 26,
+  "jp": "わかりゃいいんだよ！",
+  "en": "As long as you get it!"
+ },
+ {
+  "pack": 63,
+  "id": 27,
+  "jp": "これから　どうするんだ？",
+  "en": "So what will you do now?"
+ },
+ {
+  "pack": 63,
+  "id": 28,
+  "jp": "とりあえず‥‥\nわれわれは　この星を\n去ることにする‥‥",
+  "en": "For now...\nwe will leave\nthis planet..."
+ },
+ {
+  "pack": 63,
+  "id": 29,
+  "jp": "まてよ　オイラに\nいい　かんがえがあるぜ！",
+  "en": "Hold on! I've got\na great idea!"
+ },
+ {
+  "pack": 63,
+  "id": 30,
+  "jp": "‥‥どうせ　おまえの\nことだから‥ろくな\nかんがえじゃなかろう‥‥",
+  "en": "...Knowing you...\nit can't be a\ngood one..."
+ },
+ {
+  "pack": 63,
+  "id": 31,
+  "jp": "なに　いってんだよ\nバッチリな　アイデア\nなんだぜ！！",
+  "en": "What're you talking about?!\nIt's a totally\nawesome idea!!"
+ }
+]
