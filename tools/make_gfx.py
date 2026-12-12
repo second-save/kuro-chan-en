@@ -59,7 +59,7 @@ def draw_text(a, box, text, font, fill, outline=None, stroke=0, max_size=40, ali
     else:
         sys.exit(f'{text!r} does not fit {box}')
     h, w = al.shape
-    ox = x0 if align == 'left' else x0 + (x1 - x0 - w) // 2
+    ox = x0 if align == 'left' else x1 - w if align == 'right' else x0 + (x1 - x0 - w) // 2
     oy = y0 + (y1 - y0 - h) // 2
     ink = fill + (0 if outline is None else (outline - fill) * tone)
     reg = a[oy:oy + h, ox:ox + w]
@@ -192,7 +192,7 @@ CREDITS = {  # sheet: [(erase box = original ink, draw box = sprite rect width, 
         ((0, 2, 68, 13), (0, 1, 72, 14), 'Co-Production', 'left'),
         ((85, 2, 198, 13), (85, 1, 200, 14), '◆Enemy Design◆', 'left'),
         ((260, 4, 390, 15), (260, 3, 392, 16), 'Kanako Tsukiyama', 'left'),
-        ((403, 2, 459, 13), (403, 1, 464, 14), '◆Event', 'left'),
+        ((403, 2, 459, 13), (403, 1, 456, 14), '◆Event', 'right'),
         ((513, 3, 603, 14), (513, 2, 608, 15), '◆Sound◆', 'left'),
         ((4, 18, 84, 28), (4, 17, 88, 29), 'Aspect Co.', 'left'),
         ((105, 19, 230, 30), (105, 18, 232, 31), 'Yoshihiko Nakamura', 'left'),
@@ -212,7 +212,7 @@ CREDITS = {  # sheet: [(erase box = original ink, draw box = sprite rect width, 
         ((261, 76, 370, 87), (261, 75, 392, 88), 'Ikuko Kanou', 'left'),
         ((403, 18, 481, 29), (403, 17, 488, 30), 'Graphics◆', 'left'),
         ((403, 35, 502, 46), (403, 34, 504, 47), 'Takatoshi Tani', 'left'),
-        ((403, 50, 452, 61), (403, 49, 456, 62), 'Kazuya', 'left'),
+        ((403, 50, 452, 61), (403, 49, 450, 62), 'Kazuya', 'right'),
         ((404, 67, 469, 77), (404, 66, 472, 78), 'Yamamoto', 'left'),
         ((401, 83, 446, 94), (401, 82, 448, 95), 'Support', 'left'),
         ((514, 18, 648, 30), (514, 17, 656, 31), 'Salamander Factory', 'left'),
@@ -241,7 +241,7 @@ CREDITS = {  # sheet: [(erase box = original ink, draw box = sprite rect width, 
         ((3, 215, 118, 226), (3, 214, 136, 227), 'Mamoru Wakabayashi', 'left'),
         ((258, 211, 395, 222), (258, 210, 400, 223), '◆Background Art◆', 'left'),
         ((259, 226, 394, 237), (259, 225, 400, 238), '◆System Graphics◆', 'left'),
-        ((401, 97, 470, 113), (401, 97, 448, 111), 'Game', 'left'),
+        ((401, 97, 470, 113), (401, 97, 442, 111), '◆Game', 'right'),
         ((401, 113, 470, 128), (401, 113, 472, 128), 'Planner\u25c6', 'left'),
     ],
     'p66_e0': [
@@ -322,7 +322,7 @@ def main(src, dst):
     # title screen / options menu (pixel font, index 1)
     a = load(src, 'p29_e0')
     for x0, x1, y, t in ((898, 953, 3, 'STEREO'), (954, 1009, 3, 'RUMBLE'), (898, 953, 19, 'MONO'),
-                         (954, 981, 19, 'ON'), (982, 1011, 19, 'OFF'), (810, 878, 35, 'LIVES'), (898, 951, 35, 'SOUND')):
+                         (954, 981, 19, 'ON'), (986, 1011, 19, 'OFF'), (810, 878, 35, 'LIVES'), (898, 951, 35, 'SOUND')):
         draw_pix(a, x0, x1, y, t, 1)
     save(a, dst, 'p29_e0')
 
