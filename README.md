@@ -2,6 +2,14 @@
 
 A fan translation of *Kaettekita Cyborg Kuro-chan* (帰ってきた サイボーグクロちゃん, Konami 2002) for the PlayStation.
 
+![Kuro-chan in English](docs/kuro-chan-en.gif)
+
+| | | |
+|---|---|---|
+| ![](docs/02_intro.png) | ![](docs/03_act1.png) | ![](docs/05_gameplay.png) |
+| ![](docs/01_options.png) | ![](docs/06_ending.png) | ![](docs/08_staff.png) |
+| ![](docs/07_cast.png) | ![](docs/09_seeya.png) | ![](docs/10_save.png) |
+
 ## What is translated
 - All 181 dialogue lines: the cutscenes, plus the memory-card and save messages.
 - The menus, options, pause and save screens, and the results screen (ranks, WIN/LOSE/DRAW).
