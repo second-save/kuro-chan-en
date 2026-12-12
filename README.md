@@ -10,7 +10,7 @@ A fan translation of *Kaettekita Cyborg Kuro-chan* (帰ってきた サイボー
 Not yet translated: the title logo and copyright line, the "Winter 2002 / trial version" promo screen, and small signs in the level backgrounds.
 
 ## Applying the patch
-You need your own copy of the game: a single-track `.bin`/`.cue` image, MODE2/2352, 86,579,472 bytes.
+You need your own copy of the game: a single-track `.bin`/`.cue` image, MODE2/2352, 86,579,472 bytes, MD5 `c58122e0eba4b96063a488b1806b54e6`.
 Download the `.xdelta` file from the Releases page and apply it with [xdelta3](https://github.com/jmacd/xdelta) or [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher):
 
 ```
